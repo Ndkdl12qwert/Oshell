@@ -2,6 +2,9 @@
 .xmake/
 build/
 
+# Binary
+osh
+
 # MacOS Cache
 .DS_Store
 

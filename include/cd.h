@@ -1,6 +1,6 @@
 #ifndef CD_H
 #define CD_H
 
-void cd(char* path);
+void cd(const char* path);
 
 #endif

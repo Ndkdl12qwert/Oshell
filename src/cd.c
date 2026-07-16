@@ -1,9 +1,9 @@
 #include "cd.h"
 #include <stdio.h>
-#include <unistd.h>
 #include <stdlib.h>
+#include <unistd.h>
 
-void cd(char* path) {
+void cd(const char* path) {
     if (path == NULL || path[0] == '\0') {
         path = getenv("HOME");
         if (path == NULL) {
@@ -11,10 +11,8 @@ void cd(char* path) {
             return;
         }
     }
-    
-    if (chdir(path) == 0) {
-        
-    } else {
+
+    if (chdir(path) != 0) {
         printf("cd: %s: No such file or directory\n", path);
     }
 }
