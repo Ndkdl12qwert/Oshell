@@ -35,6 +35,6 @@ void isu(char* cmd, char* arg)
     printf("clear --- Clear screen\n");
   }
   else {
-    printf("Error: Command not found\n");
+    printf("Oshell: Error: Command '%s' not found\n", cmd);
   }
 }

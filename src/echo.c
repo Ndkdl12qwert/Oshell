@@ -5,7 +5,6 @@
 
 void echo(char* arg)
 {
-  printf("Execute echo\n");
   usleep(500000);
   if (arg[0] != '\0') {
     printf("%s\n", arg);
