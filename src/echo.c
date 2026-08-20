@@ -3,7 +3,7 @@
 #include <unistd.h>
 #include "echo.h"
 
-void delete_char(char str[], int pos) {
+static void delete_char(char str[], int pos) {
     int len = strlen(str);
     if (pos < 0 || pos >= len) return;
     

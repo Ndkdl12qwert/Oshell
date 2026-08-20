@@ -21,7 +21,7 @@ int main()
         char dir[512] = {0};
         
         getcwd(dir, sizeof(dir));
-        printf("[osh@v0.2]:%s> ", dir);
+        printf("[osh@v0.3]:%s> ", dir);
         fgets(input, sizeof(input), stdin);
         input[strcspn(input, "\n")] = 0;
         

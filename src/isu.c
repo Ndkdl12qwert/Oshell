@@ -4,6 +4,7 @@
 #include "pwd.h"
 #include "cd.h"
 #include "clear.h"
+#include "eval.h"
 #include "pipe_executor.h"
 #include <string.h>
 #include <stdio.h>
@@ -24,6 +25,8 @@ void isu(char* cmd, char* arg) {
         pwd();
     } else if (strcmp(cmd, "cd") == 0) {
         cd(arg);
+    } else if (strcmp(cmd, "eval") == 0) {
+        eval(arg);
     } else if (strcmp(cmd, "clear") == 0) {
         clear_screen();
     } else if (strcmp(cmd, "history") == 0) {
@@ -47,6 +50,7 @@ void isu(char* cmd, char* arg) {
         printf("cd --- Enter any directory\n"                );
         printf("echo --- print strings\n"                    );
         printf("clear --- Clear screen\n"                    );
+        printf("eval --- Parse command execution\n"          );
     } else {
         printf("Osh: Command '%s' not found\n", cmd);
     }
